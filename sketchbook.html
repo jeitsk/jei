@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Sketchbook</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="gallerystyle.css" />
+  </head>
+  <body id="top">
+    <div class="fundo-desfocado"></div>
+    <div id="header"></div>
+    <h1 class="titulo-pag">Sketchbook</h1>
+    <div class="main">
+      <div class="gallery" id="galeria"></div>
+        <!-- imagens -->
+        <div class="template" id="modal">
+          <div class="modal-caixa">
+            <div id="modal-midia"></div>
+            <div class="descricao">
+              <h3 id="modal-titulo"></h3>
+              <p id="modal-texto"></p>
+              <div id="modal-extras"></div>
+              <button id="btn-fechar">Fechar</button>
+            </div>
+          </div>
+        </div>
+      <button onclick="window.location.href='#top'">Voltar para o topo</button>
+    </div>
+    
+    <div id="footer"></div>
+    <script src="./scripts/make_header_footer.js" async defer></script>
+  
+    <script>
+      const portfolio=[
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchcriatura.jpg",
+          titulo: "Criatura",
+          descricao: "Rabiscos de canetinha em volta de manchas de amora pela página.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchhatsunemiku.jpg",
+          titulo: "Hatsune Miku",
+          descricao: "Fanart estilizada da Hatsune Miku. Feita com canetas marcadoras.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketcheldersn.jpg",
+          titulo: "Rostos",
+          descricao: "Rostos dos protagonistas da história em quadrinho autoral 'Prede'stino'. ",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchfenicia.jpg",
+          titulo: "Fenícia",
+          descricao: "Conceito de personagem e seus acessórios.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchcaveira.jpg",
+          titulo: "Caveira",
+          descricao: "Estudo de estrutúra óssea facial.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchcogumelo.jpg",
+          titulo: "Cogumelo, borboleta e olhos",
+          descricao: "Desenhos psicodélicos, feitos com giz oleoso, canetinhas, caneta esferográfica e marcadores de texto.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchrosto.jpg",
+          titulo: "Rosto distorcido",
+          descricao: "Desenho de observação com grafite, colado com várias fitas transparentes por cima.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchdinossauro.jpg",
+          titulo: "Dinossauros",
+          descricao: "Colagem de papel e rabiscos psicodélicos com canetas esferográficas coloridas.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchcorvo.jpg",
+          titulo: "Corvo",
+          descricao: "Estudo de anatomia de corvos e suas asas.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchmao.jpg",
+          titulo: "Mão",
+          descricao: "Estudo de anatomia da mão, volumes e hachuras.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchpassaro.jpg",
+          titulo: "Pássaro",
+          descricao: "Estudo de anatomia de pássaros e seu crânio.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchlichia.jpg",
+          titulo: "Lichia",
+          descricao: "Rabiscos retirados a partir de sementes de lichia, experimentação.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchaurora.jpg",
+          titulo: "Aurora",
+          descricao: "Design de personagem com canetas esferográficas e marcadores de texto.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchcriatura2.jpg",
+          titulo: "Criatura",
+          descricao: "Conceitos de criatura e texturas",
+          extras:[{tipo:"imagem",arquivo:"./img/portfolio/sketchbook/scketchcriatura2-1.jpg"}]
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchsereia.jpg",
+          titulo: "Sereia",
+          descricao: "Rabiscos abstratos e  sereia.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchespiral.jpg",
+          titulo: "Espirais",
+          descricao: "Estudo de hachuras, posese expressões faciais",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchlarva.jpg",
+          titulo: "Observando lagartas",
+          descricao: "Estudo de observação, e uma ideia ao observar o extintor da observação.",
+        },
+
+      ];
+    </script>
+    <script src="./scripts/midia.js" async defer></script>
+  </body>
+
+</html>

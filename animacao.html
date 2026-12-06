@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Animações</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="gallerystyle.css" />
+  </head>
+  <body id="top">
+    <div class="fundo-desfocado"></div>
+    <div id="header"></div>
+    <!--demo reel-->
+        <div class="demoreel"><h2>Demo Reel 2026</h2><iframe src="http://www.youtube.com/embed/af3nJnXCeVE?autoplay=1&loop=1&playlist=af3nJnXCeVE" frameborder="0" allowfullscreen></iframe> </div>
+    <div class="main">
+        <h1 class="titulo-pag">Animação</h1>
+        
+      <div class="gallery" id="galeria"></div>
+        <!-- imagens -->
+
+        <div class="template" id="modal">
+          <div class="modal-caixa">
+            <div id="modal-midia"></div>
+            <div class="descricao">
+              <h3 id="modal-titulo"></h3>
+              <p id="modal-texto"></p>
+              <div id="modal-extras"></div>
+              <button id="btn-fechar">Fechar</button>
+            </div>
+          </div>
+        </div>
+
+      
+      <button onclick="window.location.href='#top'">Voltar para o topo</button>
+    </div>
+    
+    <div id="footer"></div>
+    <script src="./scripts/make_header_footer.js" async defer></script>
+  
+    <script>
+      const portfolio=[
+        {
+          tipo: "video",
+          capavideo: true,
+          capa: "./img/portfolio/animações/Recabeleira-animacao.mp4",
+          arquivo: "./img/portfolio/animações/Recabeleira-animacao.mp4",
+          titulo: "Uma Reaventura no Tempo",
+          descricao: "Colaboração para o projeto de reanimar (cada um no estilo próprio) o filme Uma Aventura no Tempo com outros fãs do filme.",
+        },
+        {
+          tipo: "iframe",
+          capa: "./img/portfolio/miniaturas/thumb-microondas.png",
+          arquivo: "https://www.youtube.com/embed/osV17ZA8fqM",
+          titulo: "Micro-ondas Obsessivo Compulsivo",
+          descricao: "Curta colaborativo desenvolvido no Anima Jam, em uma semana. Animação no papel, stop motion, animação rubber hose, quadrinhos coloridos, edição e transição feitos por mim.",
+        },
+        {
+          tipo: "iframe",
+          capa: "./img/portfolio/miniaturas/thumb-ninho.png",
+          arquivo: "https://www.youtube.com/embed/zFWXHH83kMs",
+          titulo: "Ninho",
+          descricao: "Stop motion feito a partir de sementes, num fundo de papel pintado com giz.",
+        },
+        {
+          tipo: "video",
+          capavideo: true,
+          capa: "./img/portfolio/animações/psikolera-animacao.mp4",
+          arquivo: "./img/portfolio/animações/psikolera-animacao.mp4",
+          titulo:"Psikolera - hexatombe",
+          descricao:"Animação musical elaborada com inspiração na banda fictícia psikolera misturando com Hi Hi Puffy AmiYumi.",
+        },
+        {
+          tipo: "video",
+          capavideo: true,
+          capa: "./img/portfolio/animações/Recabeleira2-animacao.mp4",
+          arquivo: "./img/portfolio/animações/Recabeleira2-animacao.mp4",
+          titulo: "Uma Reaventura no Tempo",
+          descricao: "Colaboração para o projeto de reanimar (cada um no estilo próprio) o filme Uma Aventura no Tempo com outros fãs do filme.",
+        },
+        {
+          tipo: "video",
+          capavideo: true,
+          capa: "./img/portfolio/animações/rosas.mp4",
+          arquivo: "./img/portfolio/animações/rosas.mp4",
+          titulo: "Loop Alice no País das Maravilhas",
+          descricao: "Animação com movimentação contínua, com distorção de imagem.",
+        },
+        {
+          tipo: "video",
+          capavideo: true,
+          capa:"./img/portfolio/animações/labssurto-animacao.mp4",
+          arquivo: "./img/portfolio/animações/labssurto-animacao.mp4",
+          titulo: "Rotoscopia Labirinto",
+          descricao: "Personagem labirinto com rotoscopia de um gif.",
+        },
+        {
+          tipo: "iframe",
+          capa: "./img/portfolio/miniaturas/thumb-japao.png",
+          arquivo: "https://www.youtube.com/embed/kCFRNP4fZQs",
+          titulo: "É do japão",
+          descricao: "Animação musical, usando a música 'The Squip' de 'Be More Chill'. Fanart animada de uma história de GTA RP.",
+        },
+        {
+          tipo: "video",
+          capavideo: true,
+          capa:"./img/portfolio/animações/ale.mp4",
+          arquivo: "./img/portfolio/animações/ale.mp4",
+          titulo: "Alê mãos",
+          descricao: "Animação em loop feita com distorção de malha. Fanart de personagem da banda fictícia Psikolera de Hexatombe.",
+        },
+        {
+          tipo: "video",
+          capavideo: true,
+          capa:"./img/portfolio/animações/derreteu.mp4",
+          arquivo: "./img/portfolio/animações/derreteu.mp4",
+          titulo: "Derreteu",
+          descricao: "Estudo de Stop Motion feito com plastinina.",
+        },
+        
+
+      ];
+    </script>
+    <script src="./scripts/midia.js" async defer></script>
+  </body>
+
+</html>

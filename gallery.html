@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Portfólio</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="gallerystyle.css" />
+  </head>
+  <body id="top">
+    <div class="fundo-desfocado"></div>
+    <div id="header"></div>
+    <!--demo reel-->
+        <div class="demoreel"><h2>Demo Reel 2026</h2><iframe src="http://www.youtube.com/embed/af3nJnXCeVE?autoplay=1&loop=1&playlist=af3nJnXCeVE" frameborder="0" allowfullscreen></iframe> </div>
+        <h1 class="titulo-pag">Página inicial</h1>
+    <div class="main">
+      <div class="gallery" id="galeria"></div>
+  
+        <!-- imagens -->
+
+        <div class="template" id="modal">
+          <div class="modal-caixa">
+            <div id="modal-midia"></div>
+            <div class="descricao">
+              <h3 id="modal-titulo"></h3>
+              <p id="modal-texto"></p>
+              <div id="modal-extras"></div>
+              <button id="btn-fechar">Fechar</button>
+            </div>
+          </div>
+        </div>
+
+      
+      <button onclick="window.location.href='#top'">Voltar para o topo</button>
+    </div>
+    
+    <div id="footer"></div>
+    <script src="./scripts/make_header_footer.js" async defer></script>
+  
+    <script>
+      const portfolio=[
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/360.png",
+          titulo: "Turnaround 360",
+          descricao: "Estudo de rotação e consistência para pré-produção de personagem.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/tunel.jpg",
+          titulo: "Passando num túnel",
+          descricao: "Ilustração tradicional, papel gramatura 200. Pintado com aquarela, canetas marcadoras, lápis de cor e giz de cera. Personagens autorais.",
+          extras:[ {tipo: "imagem",
+            arquivo: "./img/portfolio/sketchbook/sketchconceito.jpg"},
+            {tipo:"imagem",arquivo: "./img/portfolio/sketchbook/sketchperspectiva.jpg"}],
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/aurora.jpg",
+          titulo: "Aurora e chá",
+          descricao: "Ilustração tradicional, papel gramatura 300. Pintado com aquarela, lápis de cor, canetas marcadoras e giz de cera. Personagem autoral.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/concept-artedigital.png",
+          titulo: "Concept",
+          descricao: "Estudo de personagem e movimentação de roupa."
+        },
+        
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/jae.png",
+          titulo: "Jae e Quibungo",
+          descricao: "De Hexatombe (Ordem Paranormal), fanart de Jae colocamdo lampiões para encurralar a criatura.",
+        },
+        {
+          tipo: "iframe",
+          capavideo: false,
+          capa: "./img/portfolio/miniaturas/thumb-ninho.png",
+          arquivo: "https://www.youtube.com/embed/zFWXHH83kMs",
+          titulo: "Ninho",
+          descricao: "Stop motion feito a partir de sementes, num fundo de papel pintado com giz.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchmao.jpg",
+          titulo: "Mão",
+          descricao: "Estudo de anatomia da mão, volumes e hachuras.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/sketchbook/sketchcogumelo.jpg",
+          titulo: "Cogumelo, borboleta e olhos",
+          descricao: "Desenhos psicodélicos, feitos com giz oleoso, canetinhas, caneta esferográfica e marcadores de texto.",
+        },
+        {
+          tipo: "video",
+          capa:"./img/portfolio/miniaturas/thumb-psikolera.png",
+          arquivo: "./img/portfolio/animações/psikolera-animacao.mp4",
+          titulo:"Psikolera - hexatombe",
+          descricao:"Animação musical elaborada com inspiração na banda fictícia psikolera misturando com Hi Hi Puffy AmiYumi.",
+         
+        }
+
+      ];
+    </script>
+    <script src="./scripts/midia.js" async defer></script>
+  </body>
+
+</html>

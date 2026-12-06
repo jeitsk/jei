@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Artes digitais</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="gallerystyle.css" />
+  </head>
+  <body id="top">
+    <div class="fundo-desfocado"></div>
+    <div id="header"></div>
+    <h1 class="titulo-pag">Arte digital</h1>
+    
+    <div class="main">
+      <div class="gallery" id="galeria"></div>
+  
+        <!-- imagens -->
+
+        <div class="template" id="modal">
+          <div class="modal-caixa">
+            <div id="modal-midia"></div>
+            <div class="descricao">
+              <h3 id="modal-titulo"></h3>
+              <p id="modal-texto"></p>
+              <div id="modal-extras"></div>
+              <button id="btn-fechar">Fechar</button>
+            </div>
+          </div>
+        </div>
+
+      
+      <button onclick="window.location.href='#top'">Voltar para o topo</button>
+    </div>
+    
+    <div id="footer"></div>
+    <script src="./scripts/make_header_footer.js" async defer></script>
+  
+    <script>
+      const portfolio=[
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/360.png",
+          titulo: "Turnaround 360",
+          descricao: "Estudo de rotação e consistência para pré-produção de personagem.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/fullbody-artedigital.png",
+          titulo: "Personagem corpo inteiro",
+          descricao: "Design de personagem para RPG de corpo inteiro.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/jae.png",
+          titulo: "Jae e Quibungo",
+          descricao: "De Hexatombe (Ordem Paranormal), fanart de Jae colocamdo lampiões para encurralar a criatura.",
+        },
+        {
+            tipo: "imagem",
+            arquivo: "./img/portfolio/arte digital/concept-artedigital.png",
+            titulo: "Concept",
+            descricao: "Estudo de personagem e movimentação de roupa."
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/fenicia.png",
+          titulo: "Fenícia",
+          descricao: "Rosto e torso de personagem autoral.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/elderconcept.png",
+          titulo: "Elder conceitos",
+          descricao: "Conceitos de vestimenta e poderes de sangue.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/jaser-artedigital.png",
+          titulo: "Jaser",
+          descricao: "Fanart de Jaser (Enigma do medo).",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/pincel-artedigital.png",
+          titulo: "Lumen",
+          descricao: "Fanart de Lumen.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/elderbanheira-artedigital.png",
+          titulo: "Elder conceito",
+          descricao: "Conceito de ideias para ambientação e atmosfera da personalidade de Elder.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/jeiicon-artedigital.png",
+          titulo: "Jei icon",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/eldersangue-artedigital.png",
+          titulo: "Elder conceito",
+          descricao: "Personagem submergido e sangue, conceito referenciando seus poderes.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/jeiicon2-artedigital.png",
+          titulo: "Jei icon",
+          descricao: "Estudo de contrastes e mistura de cores, lembrando uma estética de glitch, algo dando erro.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/eldersn.png",
+          titulo: "Abraço",
+          descricao: "Elder e Sn, personagens da história em quadrinhos autoral: Prede'stino.",
+        },
+        {
+          tipo: "imagem",
+          arquivo: "./img/portfolio/arte digital/snsilly-artedigital.png",
+          titulo: "SN minimalista",
+          descricao: "Traços mais simples e engraçadinhos.",
+        }
+      ];
+    </script>
+    <script src="./scripts/midia.js" async defer></script>
+  </body>
+
+</html>
