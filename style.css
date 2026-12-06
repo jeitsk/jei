@@ -36,7 +36,7 @@ h1, h2 {
 }
 
 .col2 a:visited, .col2 a:link{
-    color:#1a28be;
+    color:#ebccff;
     font-weight: bold;
     background: linear-gradient(to bottom, rgba(255,255,255,0) 40%,rgba(255,211,221,0.7) 41%, rgba(255,211,221,0.7) 75%, rgba(255,255,255,0) 76%);
     text-decoration: underline 3px;
@@ -45,7 +45,7 @@ h1, h2 {
 }
 
 a:link {
-    color:#1a28be;
+    color:#ebccff;
     font-weight: bold;
     text-decoration: none;
 }
