@@ -244,17 +244,17 @@ button:hover{
         max-width: 100% !important;
         position: static !important;
         margin-left: 0 !important;
-        margin-bottom: 16px !important;
+        margin-bottom: 12px !important;
         box-sizing: border-box;
         }
         .col1 .container{
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 9px;
+            gap: 2px;
             height: auto !important;
             min-width: 0 !important;
-            padding-bottom: 12px !important;
+            padding-bottom: 18px !important;
             padding: 15% !important;
         }
         .col1 .container h2{
@@ -268,14 +268,18 @@ button:hover{
         }
         .col2{
             width: 100% !important;
-            max-width: 100% !important;
+            max-width: 200% !important;
             box-sizing: border-box;
         }
         .col2 .sec p{
-            padding: 5% !important;
+            padding: 1% !important;
         }
         .grid{
             grid-template-columns: 1fr !important;
+        }
+        .footer-item h2{
+            font-size: 15px;
+            padding-top: 10px;
         }
 
 }
