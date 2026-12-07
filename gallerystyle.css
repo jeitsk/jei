@@ -163,6 +163,7 @@ hr {
 
 /*demo reel*/
 .demoreel{
+  display: block;
   margin: auto;
   top: 0;
   width: 60%;
@@ -176,7 +177,6 @@ hr {
   max-width: 100%;
   aspect-ratio: 16/9;
   box-shadow:0 8px 25px #c21a30;
-  display: block;
   border: none;
 }
 .demoreel :hover{
