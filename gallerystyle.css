@@ -164,16 +164,17 @@ hr {
 /*demo reel*/
 .demoreel{
   position:sticky;
-  min-width: 100%;
   text-align: center;
 }
 .demoreel h2{
   margin-bottom: 15px;
 }
 .demoreel iframe{
+  width: 400vh;
   aspect-ratio: 16/9;
+  max-width: 100%;
   box-shadow:0 8px 25px #c21a30;
-  display:block;
+  display: block;
 }
 .demoreel :hover{
   transform: scale(1.0);
