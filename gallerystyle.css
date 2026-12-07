@@ -163,9 +163,9 @@ hr {
 
 /*demo reel*/
 .demoreel{
-  position:sticky;
+  margin: auto;
   top: 0;
-  width: 100%;
+  width: 60%;
   text-align: center;
 }
 .demoreel h2{
